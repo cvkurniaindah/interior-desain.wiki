@@ -12,3 +12,5 @@ Billboard adalah bentuk promosi iklan luar ruang dengan ukuran besar. Bisa diseb
 
 ![](http://i64.tinypic.com/2zgffb4.jpg)
 
+[cv.kurnia indah](http://www.kurniaindah.com)
+
