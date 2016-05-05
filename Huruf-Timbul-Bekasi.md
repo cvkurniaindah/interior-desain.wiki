@@ -14,3 +14,9 @@ Billboard adalah bentuk promosi iklan luar ruang dengan ukuran besar. Bisa diseb
 
 [cv.kurnia indah](http://www.kurniaindah.com)
 
+
+website : www.kurniaindah.com
+
+Contact : CV.Kurnia Indah
+         Pepaya raya no 21 bekasi barat
+Phone : 081386764465
