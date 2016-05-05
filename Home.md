@@ -1,6 +1,6 @@
 CV. Kurnia Indah
 
-![](http://tinypic.com/m/ji1jx0/4)
+![](http://i64.tinypic.com/495g.jpg)
 
 CV. Kurnia Indah is Design & Built, General Supplier and Trade
 Company
